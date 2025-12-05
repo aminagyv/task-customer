@@ -16,3 +16,4 @@ public interface CustomerClient {
     @GetMapping("/{id}")
     CustomerResponseDto test(@PathVariable Long id);
 }
+//deyisiklik
